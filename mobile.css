@@ -1,0 +1,108 @@
+@media (max-width: 850px) {
+  .site-header {
+    padding: 0 5vw;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 75px;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .6rem;
+    padding: 1rem 5vw 1.5rem;
+    background: var(--paper);
+    box-shadow: var(--shadow);
+  }
+
+  .primary-nav.open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    width: 100%;
+  }
+
+  .hero,
+  .section,
+  .page-hero,
+  .cta-band {
+    padding-right: 7vw;
+    padding-left: 7vw;
+  }
+
+  .hero {
+    min-height: 540px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-layout,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    min-height: 560px;
+    padding-top: 4rem;
+    padding-bottom: 6rem;
+  }
+
+  .hero-note {
+    right: auto;
+    bottom: 2rem;
+    left: 7vw;
+  }
+
+  .hero-actions,
+  .section-heading,
+  .cta-band {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero-actions {
+    gap: 1rem;
+  }
+
+  .section {
+    padding-top: 3.8rem;
+    padding-bottom: 3.8rem;
+  }
+
+  .feature-grid,
+  .card-grid,
+  .stats-band,
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-image {
+    height: 220px;
+  }
+
+  .page-hero {
+    padding-top: 4rem;
+  }
+
+  .contact-form {
+    padding: 1.2rem;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .7rem;
+  }
+}
